@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Chester, UK</title>
+
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to Chester</h1>
+
+        <p id="info">
+            Click the button below to learn about Chester.
+        </p>
+
+        <button onclick="showInfo()">Learn About Chester</button>
+    </div>
+
+    <script>
+        // JavaScript function to update the page content
+        function showInfo() {
+            document.getElementById("info").textContent =
+                "Chester is a historic city in northwest England, founded as a Roman fort in AD 79. " +
+                "It is famous for its well-preserved city walls, medieval Rows, and landmarks such as " +
+                "the Eastgate Clock and Chester Zoo.";
+        }
+    </script>
+
+</body>
+</html>
